@@ -1,0 +1,43 @@
+# CS 691 Project
+# PC Builder Web Application 
+## Pace University, NYC
+## Seidenberg School of CSIS
+## Guided By: Prof. Henry T. Wong
+## TEAM DICE
+<p align="center">
+  <img src="" width="275" height="350" alt="Kevin"/>
+  <img src="" width="275" height="350" alt="Siyuan"/>
+  <img src="" width="275" height="350" alt="Xu"/>
+  <img src="" width="275" height="350" alt="Haimiao"/>
+  <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
+  <img src="" width="275" height="350" alt="Sichao"/>
+</p>
+
+### Team Members
+1. Kevin Song
+2. Siyuan He
+3. Xu Zhang
+4. Haimiao Yu
+5. Chhanna Gaha (cg14129n@pace.edu)
+6. Sichao Liu
+## App Description
+The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy to use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the addition of the rating system, forum section, and tech news pages, we aim to make the web app an interactive and social platform as well.
+
+## Project Presentations Slides
+* [Deliverable 1](https://drive.google.com/file/d/1ZjjA3ZFRGzam9IQBI9zyD194yVnAsnhV/view?usp=sharing)
+* [Deliverable 2](https://drive.google.com/file/d/1KFofZQmpuI04TZQ74vytjOqBa7ZyY0jV/view?usp=sharing)
+## Project Presentation Videos
+## Technical Paper
+> [Technical Paper](https://drive.google.com/file/d/1fMhabewWvrB6wAZczgniWgyT3nJAF_kG/view?usp=sharing)
+## Technologies
+* ReactJS
+* Google Firebase
+* MySQL
+* Python
+* Miro 
+## Communication
+* Zoom
+* WeChat
+* Whatsapp
+
+
