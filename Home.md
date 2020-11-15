@@ -2,7 +2,7 @@
 # PC Builder Web Application 
 ## Pace University, NYC
 ## Seidenberg School of CSIS
-## Guided By: Prof. Henry T. Wong
+## Guided By: Prof. Henry Wong
 ## TEAM DICE
 <p align="center">
   <img src="" width="275" height="350" alt="Kevin"/>
