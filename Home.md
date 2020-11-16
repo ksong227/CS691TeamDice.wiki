@@ -27,8 +27,8 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Deliverable 1](https://drive.google.com/file/d/1ZjjA3ZFRGzam9IQBI9zyD194yVnAsnhV/view?usp=sharing)
 * [Deliverable 2](https://drive.google.com/file/d/1KFofZQmpuI04TZQ74vytjOqBa7ZyY0jV/view?usp=sharing)
 ## Project Presentation Videos
-* [Presentation 1] (https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
-* [Presentation 2] (https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
+* [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
+* [Presentation 2](https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
 ## Technical Paper
 > [Technical Paper](https://drive.google.com/file/d/1fMhabewWvrB6wAZczgniWgyT3nJAF_kG/view?usp=sharing)
 ## Technologies
