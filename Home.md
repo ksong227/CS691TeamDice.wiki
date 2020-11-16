@@ -5,10 +5,10 @@
 ## Guided By: Prof. Henry Wong
 ## TEAM DICE
 <p align="center">
-  <img src="" width="275" height="350" alt="Kevin"/>
+  <img src="blob:https://mega.nz/af12465d-314e-465a-b28e-6e849c23cdfa" width="275" height="350" alt="Kevin"/>
   <img src="" width="275" height="350" alt="Siyuan"/>
   <img src="" width="275" height="350" alt="Xu"/>
-  <img src="https://drive.google.com/file/d/15i8HMIYdO-y3BcZ5fF5I5AYXOwRL_STN/preview" width="275" height="350" alt="Haimiao"/>
+  <img src="" width="275" height="350" alt="Haimiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
   <img src="" width="275" height="350" alt="Sichao"/>
 </p>
