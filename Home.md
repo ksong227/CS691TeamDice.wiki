@@ -5,7 +5,7 @@
 ## Guided By: Prof. Henry Wong
 ## TEAM DICE
 <p align="center">
-  <img src="blob:https://mega.nz/af12465d-314e-465a-b28e-6e849c23cdfa" width="275" height="350" alt="Kevin"/>
+  <img src="https://cdn.discordapp.com/attachments/370112897927348224/777960473168969809/0.PNG" width="275" height="350" alt="Kevin"/>
   <img src="" width="275" height="350" alt="Siyuan"/>
   <img src="" width="275" height="350" alt="Xu"/>
   <img src="" width="275" height="350" alt="Haimiao"/>
