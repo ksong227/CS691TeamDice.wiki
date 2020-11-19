@@ -17,7 +17,7 @@
 1. Kevin Song (ks56450p@pace.edu)
 2. Siyuan He
 3. Xu Zhang (xz48433n@pace.edu)
-4. Haimiao Yu 
+4. Haimiao Yu (hy84742N@pace.edu)
 5. Chhanna Gaha (cg14129n@pace.edu)
 6. Sichao Liu (sl39575n@pace.edu)
 ## App Description
