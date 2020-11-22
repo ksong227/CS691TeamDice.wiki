@@ -6,7 +6,7 @@
 ## TEAM DICE
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/370112897927348224/777960904230436894/0.PNG" width="250" height="350" alt="Kevin"/>
-  <img src="https://i.ibb.co/6gqhzB9/We-Chat-Image-20201122170509.jpg" width="275" height="350" alt="Siyuan"/>
+  <img src="https://i.ibb.co/km2MfWj/We-Chat-Image-20201122170509.jpg" width="275" height="350" alt="Siyuan"/>
   <img src="" width="275" height="350" alt="Xu"/>
   <img src="" width="275" height="350" alt="Haimiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
