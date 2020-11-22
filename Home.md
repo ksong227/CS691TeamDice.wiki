@@ -33,7 +33,9 @@ The aim of this project is to create a simple yet powerful website that conglome
 > [Technical Paper](https://drive.google.com/file/d/1fMhabewWvrB6wAZczgniWgyT3nJAF_kG/view?usp=sharing)
 ## Technologies
 * ReactJS
-* Google Firebase
+* NodeJS
+* Postman
+* MangoDB
 * MySQL
 * Python
 * Miro 
