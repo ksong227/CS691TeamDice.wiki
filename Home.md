@@ -15,7 +15,7 @@
 
 ### Team Members
 1. Kevin Song (ks56450p@pace.edu)
-2. Siyuan He
+2. Siyuan He （sh92928n@pace.edu）
 3. Xu Zhang (xz48433n@pace.edu)
 4. Haimiao Yu (hy84742N@pace.edu)
 5. Chhanna Gaha (cg14129n@pace.edu)
