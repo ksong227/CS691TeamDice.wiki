@@ -14,12 +14,12 @@
 </p>
 
 ### Team Members
-1. Kevin Song (ks56450p@pace.edu)
-2. Siyuan He (sh92928n@pace.edu)
-3. Xu Zhang (xz48433n@pace.edu)
-4. Haimiao Yu (hy84742N@pace.edu)
-5. Chhanna Gaha (cg14129n@pace.edu)
-6. Sichao Liu (sl39575n@pace.edu)
+1. Kevin Song (ks56450p@pace.edu)(Scrum Master)
+2. Siyuan He (sh92928n@pace.edu)(Developer)
+3. Xu Zhang (xz48433n@pace.edu)(Developer)
+4. Haimiao Yu (hy84742N@pace.edu)(Developer)
+5. Chhanna Gaha (cg14129n@pace.edu)(Developer)
+6. Sichao Liu (sl39575n@pace.edu)(Product Owner)
 ## App Description
 The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy to use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the addition of the rating system, forum section, and tech news pages, we aim to make the web app an interactive and social platform as well.
 
