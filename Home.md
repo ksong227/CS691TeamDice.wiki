@@ -35,7 +35,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 * ReactJS
 * NodeJS
 * Postman
-* MangoDB
+* MongoDB
 * MySQL
 * Python
 * Miro 
