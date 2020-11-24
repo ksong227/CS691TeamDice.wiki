@@ -10,7 +10,7 @@
   <img src="https://i.ibb.co/2jd30Zh/Wechat-IMG3276.jpg" width="275" height="350" alt="Xu"/>
   <img src="" width="275" height="350" alt="Haimiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
-  <img src="" width="275" height="350" alt="Sichao"/>
+  <img src="https://drive.google.com/file/d/19kRRo9IH1W7LeV67VocYvppkuD4--WpA/view?usp=sharing" width="275" height="350" alt="Sichao"/>
 </p>
 
 ### Team Members
@@ -30,14 +30,12 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
 * [Presentation 2](https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
 ## Technical Paper
-> [Technical Paper](https://drive.google.com/file/d/1ChSf54gXRZNxsRNMO-mrCgYUObsuO43Y/view?usp=sharing)
+> [Technical Paper](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
 ## Technologies
 * ReactJS
 * NodeJS
 * Postman
 * MongoDB
-* MySQL
-* Python
 * Miro 
 ## Communication
 * Zoom
