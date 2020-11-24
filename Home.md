@@ -10,7 +10,7 @@
   <img src="https://i.ibb.co/2jd30Zh/Wechat-IMG3276.jpg" width="275" height="350" alt="Xu"/>
   <img src="" width="275" height="350" alt="Haimiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
-  <img src="https://imgur.com/QVJddam" width="275" height="350" alt="Sichao"/>
+  <img src="https://i.imgur.com/QVJddam.jpg" title="source: imgur.com" width="275" height="350" alt="Sichao"/>
 </p>
 
 ### Team Members
