@@ -26,9 +26,11 @@ The aim of this project is to create a simple yet powerful website that conglome
 ## Project Presentations Slides
 * [Deliverable 1](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
 * [Deliverable 2](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
+* [Deliverable 3](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
 ## Project Presentation Videos
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
 * [Presentation 2](https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
+* [Final Presentation](https://drive.google.com/file/d/1jJnmbkPSL6qp2wV8Aod3GxyqzRN6L7CZ/view?usp=sharing)
 ## Project Demo Video
 * [CS 691 Final Video](https://drive.google.com/file/d/1fJUrFQp9pKdTl8e8o-Dj8UGnCod60Q-8/view?usp=sharing)
 ## Technical Paper
