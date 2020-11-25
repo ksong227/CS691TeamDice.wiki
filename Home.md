@@ -8,7 +8,7 @@
   <img src="https://cdn.discordapp.com/attachments/370112897927348224/777960904230436894/0.PNG" width="250" height="350" alt="Kevin"/>
   <img src="https://i.ibb.co/km2MfWj/We-Chat-Image-20201122170509.jpg" width="275" height="350" alt="Siyuan"/>
   <img src="https://i.ibb.co/2jd30Zh/Wechat-IMG3276.jpg" width="275" height="350" alt="Xu"/>
-  <img src="" width="275" height="350" alt="Haimiao"/>
+  <img src="" width="275" height="350" alt="Haomiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
   <img src="https://i.imgur.com/QVJddam.jpg" title="source: imgur.com" width="275" height="350" alt="Sichao"/>
 </p>
@@ -35,6 +35,8 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [CS 691 Final Video](https://drive.google.com/file/d/1fJUrFQp9pKdTl8e8o-Dj8UGnCod60Q-8/view?usp=sharing)
 ## Technical Paper
 > [Technical Paper](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
+## User Manual
+* [User Manual](https://drive.google.com/file/d/13kgEvVMDZ_kXJF7wUwXy-ARikJXH8vRE/view?usp=sharing)
 ## Technologies
 * ReactJS
 * NodeJS
