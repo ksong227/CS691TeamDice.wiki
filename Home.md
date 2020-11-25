@@ -9,7 +9,7 @@
   <img src="https://i.ibb.co/km2MfWj/We-Chat-Image-20201122170509.jpg" width="275" height="350" alt="Siyuan"/>
   <img src="https://i.ibb.co/2jd30Zh/Wechat-IMG3276.jpg" width="275" height="350" alt="Xu"/>
   <img src="https://i.ibb.co/dbrT8xz/123.jpg" width="275" height="350" alt="Haomiao"/>
-  <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
+  <img src="https://ibb.co/NNH8Xh7" width="275" height="350" alt="Chhanna"/>
   <img src="https://i.imgur.com/QVJddam.jpg" title="source: imgur.com" width="275" height="350" alt="Sichao"/>
 </p>
 
