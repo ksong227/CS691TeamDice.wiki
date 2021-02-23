@@ -24,9 +24,15 @@
 The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy to use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the addition of the rating system, forum section, and tech news pages, we aim to make the web app an interactive and social platform as well.
 
 ## Project Presentations Slides
-* [Deliverable 1](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
-* [Deliverable 2](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
-* [Deliverable 3](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
+* Deliverable 1
+[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
+[(Drive)](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
+* Deliverable 2
+[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
+[(Drive)](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
+* Deliverable 3
+[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%203.pptx)
+[(Drive)](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
 ## Project Presentation Videos
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
 * [Presentation 2](https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
@@ -34,9 +40,13 @@ The aim of this project is to create a simple yet powerful website that conglome
 ## Project Demo Video
 * [CS 691 Final Video](https://drive.google.com/file/d/1fJUrFQp9pKdTl8e8o-Dj8UGnCod60Q-8/view?usp=sharing)
 ## Technical Paper
-> [Technical Paper](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
+* Technical Paper
+[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
+[(Drive)](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
 ## User Manual
-* [User Manual](https://drive.google.com/file/d/13kgEvVMDZ_kXJF7wUwXy-ARikJXH8vRE/view?usp=sharing)
+* User Manual
+[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20Builder%20Web%20App%20User%20Manual.docx)
+[(Drive)](https://drive.google.com/file/d/13kgEvVMDZ_kXJF7wUwXy-ARikJXH8vRE/view?usp=sharing)
 ## Technologies
 * ReactJS
 * NodeJS
