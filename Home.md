@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://cdn.discordapp.com/attachments/349420886509617153/804527319284318218/0.jpg" width="275" height="350" alt="Kevin"/>
   <img src="https://i.ibb.co/km2MfWj/We-Chat-Image-20201122170509.jpg" width="275" height="350" alt="Siyuan"/>
-  <img src="https://i.ibb.co/L1T4yNv/123.jpg" height="350" alt="Xu"/>
+  <img src="https://i.ibb.co/L1T4yNv/123.jpg" width="275"  height="350" alt="Xu"/>
   <img src="https://i.ibb.co/dbrT8xz/123.jpg" width="275" height="350" alt="Haomiao"/>
   <img src="https://drive.google.com/uc?export=view&id=1wEVRM5lEhSv_5tv-o8Ky6nbJI-tpgRrh" width="275" height="350" alt="Chhanna"/>
   <img src="https://i.imgur.com/QVJddam.jpg" title="source: imgur.com" width="275" height="350" alt="Sichao"/>
