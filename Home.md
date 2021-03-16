@@ -44,17 +44,17 @@ The aim of this project is to create a simple yet powerful website that conglome
 
 ### Project Presentation Slides
 * Deliverable 1
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
-[(Drive)](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
+[(View)](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
 * Deliverable 2
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
-[(Drive)](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
+[(View)](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
 * Deliverable 3
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
-[(Drive)](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
+[(View)](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
 * Deliverable 4
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%203.pptx)
-[(Drive)](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/blob/main/wiki/PC%20builder%20web%20application%204.pptx)
+[(View)](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
 
 ### Project Presentation Videos
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
@@ -69,28 +69,20 @@ The aim of this project is to create a simple yet powerful website that conglome
 
 ### Project Presentation Slides
 * Deliverable 5
-[(Github)](link)
-[(Drive)](link)
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/blob/main/wiki/PC%20builder%20web%20application%205.pptx)
 * Deliverable 6
-[(Github)](link)
-[(Drive)](link)
 
 ### Project Presentation Videos
-* [Presentation 5](link)
-* [Presentation 6](link)
-
+* [Presentation 5](https://drive.google.com/file/d/1zhAvBCzuWFE2HIQ7jbbjGXl5eiVFgaaK/view?usp=sharing)
+* Presentation 6
 ---
 ## Additional Material
 
 ### Technical Paper
-* Technical Paper
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
-[(Drive)](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
+[Direct DL](https://github.com/ksong227/CS691TeamDice/blob/main/wiki/tech%20paper%20v1.6.docx)
 
 ### User Manual
-* User Manual
-[(Github)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20Builder%20Web%20App%20User%20Manual.docx)
-[(Drive)](https://drive.google.com/file/d/13kgEvVMDZ_kXJF7wUwXy-ARikJXH8vRE/view?usp=sharing)
+[Direct DL](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20Builder%20Web%20App%20User%20Manual.docx)
 
 ---
 
