@@ -71,10 +71,14 @@ The aim of this project is to create a simple yet powerful website that conglome
 * Deliverable 5
 [(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%205.pptx)
 * Deliverable 6
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%206.pptx)
+* Deliverable 7
+[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%207.pptx)
+
 
 ### Project Presentation Videos
 * [Presentation 5](https://drive.google.com/file/d/1zhAvBCzuWFE2HIQ7jbbjGXl5eiVFgaaK/view?usp=sharing)
-* Presentation 6
+* [Presentation 6](https://drive.google.com/file/d/1fTiXfSv0dhzLzdGylEqYfS4EjG5b-QOt/view?usp=sharing)
 ---
 ## Additional Material
 
