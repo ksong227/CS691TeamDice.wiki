@@ -79,6 +79,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 ### Project Presentation Videos
 * [Presentation 5](https://drive.google.com/file/d/1zhAvBCzuWFE2HIQ7jbbjGXl5eiVFgaaK/view?usp=sharing)
 * [Presentation 6](https://drive.google.com/file/d/1fTiXfSv0dhzLzdGylEqYfS4EjG5b-QOt/view?usp=sharing)
+* [Presentation 7](https://drive.google.com/file/d/19TbEWdjQA3X20nZUibRCZC1gKedlwJD3/view?usp=sharing)
 ---
 ## Additional Material
 
