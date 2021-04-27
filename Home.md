@@ -1,7 +1,7 @@
 # CS 691 Capstone Project - PC Builder Web Application 
 ### Pace University, Seidenberg School of CSIS, Guided By: Prof. Henry Wong
 
-## Team Dice Members
+## Team 'Dice' Members
 
 <table>
 		<tr>
