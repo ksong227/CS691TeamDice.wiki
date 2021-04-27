@@ -37,7 +37,7 @@ Sichao Liu (sl39575n@pace.edu) (Product Owner)
 ---
 
 ## Project Description
-The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy to use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the addition of the rating system, forum section, and tech news pages, we aim to make the web app an interactive and social platform as well.
+The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy-to-use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the planned addition of the rating system, forum section, and tech news pages in the future, we aim to make the web app an interactive and social platform as well.
 
 ---
 ## Fall 2020 Deliverables
