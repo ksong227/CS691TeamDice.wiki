@@ -14,7 +14,7 @@ Kevin Song (ks56450p@pace.edu) (Scrum Master)
 Siyuan He (sh92928n@pace.edu) (Developer)
 			</td>
 			<td>
-<img src="https://i.ibb.co/L1T4yNv/123.jpg" width="350"  height="350" alt="Xu"/><br>
+<img src="https://ibb.co/j5q16RT" width="350"  height="350" alt="Xu"/><br>
 Xu Zhang (xz48433n@pace.edu) (Developer)
 			</td>
 		</tr>
