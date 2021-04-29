@@ -49,8 +49,8 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Deliverable 4](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%204.pptx)
 
 ### Project Presentation Videos
-* [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
-* [Presentation 2](https://drive.google.com/file/d/1_a5pYTudQjAsBN_1uCAyw_uWSpzIlrLl/view?usp=sharing)
+* [Presentation 1](https://youtu.be/a6Q-pzx6zpw)
+* [Presentation 2](https://youtu.be/qCKlmBnx-Nk)
 * [Presentation 4](https://www.youtube.com/watch?v=8pTDSUpy5K4)
 
 ### Project Demo Video
@@ -66,9 +66,9 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Deliverable 8](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%208.pptx)
 
 ### Project Presentation Videos
-* [Presentation 5](https://drive.google.com/file/d/1zhAvBCzuWFE2HIQ7jbbjGXl5eiVFgaaK/view?usp=sharing)
-* [Presentation 6](https://drive.google.com/file/d/1fTiXfSv0dhzLzdGylEqYfS4EjG5b-QOt/view?usp=sharing)
-* [Presentation 7](https://drive.google.com/file/d/19TbEWdjQA3X20nZUibRCZC1gKedlwJD3/view?usp=sharing)
+* [Presentation 5](https://youtu.be/adKCtNKebDk)
+* [Presentation 6](https://youtu.be/6b5nxNPxcrs)
+* [Presentation 7](https://youtu.be/ldhJN-4ua4Q)
 * [Presentation 8](https://www.youtube.com/watch?v=rZ-z8SGrWbQ)
 ---
 ## Additional Material
