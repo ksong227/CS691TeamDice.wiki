@@ -45,16 +45,12 @@ The aim of this project is to create a simple yet powerful website that conglome
 ### Project Presentation Slides
 * Deliverable 1
 [(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
-[(View)](https://drive.google.com/file/d/1WXoxOX5xwMB-xIANuh7dLW1hXSi1Oebj/view?usp=sharing)
 * Deliverable 2
 [(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
-[(View)](https://drive.google.com/file/d/18TjhtDiDu-BoavSdQNhFAaQxAzcU2FnV/view?usp=sharing)
 * Deliverable 3
 [(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
-[(View)](https://drive.google.com/file/d/1baneA5uclGgBRT-EkeAUyMcZSMsDTnYS/view?usp=sharing)
 * Deliverable 4
 [(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%204.pptx)
-[(View)](https://drive.google.com/file/d/1kEcxLLpy53B1ogmqIRyb2UXqdOWmQRnl/view?usp=sharing)
 
 ### Project Presentation Videos
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
