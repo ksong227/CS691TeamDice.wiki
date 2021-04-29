@@ -43,14 +43,10 @@ The aim of this project is to create a simple yet powerful website that conglome
 ## Fall 2020 Deliverables
 
 ### Project Presentation Slides
-* Deliverable 1
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
-* Deliverable 2
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
-* Deliverable 3
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
-* Deliverable 4
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%204.pptx)
+* [Deliverable 1](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
+* [Deliverable 2](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%202.pptx)
+* [Deliverable 3](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/Tech%20Paper%20v1.0.docx)
+* [Deliverable 4](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%204.pptx)
 
 ### Project Presentation Videos
 * [Presentation 1](https://drive.google.com/file/d/1LX_alFBN45HiM-0o7iLAr9UquZ3pJpTd/view?usp=sharing)
@@ -64,13 +60,10 @@ The aim of this project is to create a simple yet powerful website that conglome
 ## Spring 2021 Deliverables
 
 ### Project Presentation Slides
-* Deliverable 5
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%205.pptx)
-* Deliverable 6
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%206.pptx)
-* Deliverable 7
-[(Direct DL)](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%207.pptx)
-
+* [Deliverable 5](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%205.pptx)
+* [Deliverable 6](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%206.pptx)
+* [Deliverable 7](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%207.pptx)
+* [Deliverable 8](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%208.pptx)
 
 ### Project Presentation Videos
 * [Presentation 5](https://drive.google.com/file/d/1zhAvBCzuWFE2HIQ7jbbjGXl5eiVFgaaK/view?usp=sharing)
