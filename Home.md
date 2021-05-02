@@ -54,7 +54,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Presentation 4](https://www.youtube.com/watch?v=8pTDSUpy5K4)
 
 ### Project Demo Video
-* [Application Demo](https://drive.google.com/file/d/1fJUrFQp9pKdTl8e8o-Dj8UGnCod60Q-8/view?usp=sharing)
+* [Project Demo](https://youtu.be/UK_T4BZNfHE)
 
 ---
 ## CS692 - Spring 2021 Deliverables
@@ -70,6 +70,10 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Presentation 6](https://youtu.be/6b5nxNPxcrs)
 * [Presentation 7](https://youtu.be/ldhJN-4ua4Q)
 * [Presentation 8](https://www.youtube.com/watch?v=lQdM3bNEGYw)
+
+### Project Demo Video
+* [Project Demo](https://youtu.be/h_plnzdEI_I)
+
 ---
 ## Additional Material
 
