@@ -40,7 +40,7 @@ Sichao Liu (sl39575n@pace.edu) (Product Owner)
 The aim of this project is to create a simple yet powerful website that conglomerates the latest computer parts on the market into one place. We want to eliminate the intimidating aspect of buying a customized PC by incorporating an easy-to-use interface where casual buyers can create a computer that balances both their personal needs and budget. Enthusiasts can find more detailed options allowing for advanced customization and part searches. Finally, with the planned addition of the rating system, forum section, and tech news pages in the future, we aim to make the web app an interactive and social platform as well.
 
 ---
-## Fall 2020 Deliverables
+## CS691 - Fall 2020 Deliverables
 
 ### Project Presentation Slides
 * [Deliverable 1](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%201.pptx)
@@ -57,7 +57,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Application Demo](https://drive.google.com/file/d/1fJUrFQp9pKdTl8e8o-Dj8UGnCod60Q-8/view?usp=sharing)
 
 ---
-## Spring 2021 Deliverables
+## CS692 - Spring 2021 Deliverables
 
 ### Project Presentation Slides
 * [Deliverable 5](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20builder%20web%20application%205.pptx)
