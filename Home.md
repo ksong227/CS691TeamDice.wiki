@@ -78,7 +78,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 ## Additional Material
 
 ### Technical Paper
-[Direct DL](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/tech%20paper%20v1.8.docx)
+[Direct DL](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/tech%20paper%20v1.8.1.docx)
 
 ### User Manual
 [Direct DL](https://github.com/ksong227/CS691TeamDice/raw/main/wiki/PC%20Builder%20Web%20App%20User%20Manual.docx)
