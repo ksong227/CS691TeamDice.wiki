@@ -51,7 +51,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 ### Project Presentation Videos
 * [Presentation 1](https://youtu.be/a6Q-pzx6zpw)
 * [Presentation 2](https://youtu.be/qCKlmBnx-Nk)
-* [Presentation 4](https://www.youtube.com/watch?v=8pTDSUpy5K4)
+* [Presentation 4](https://youtu.be/8pTDSUpy5K4)
 
 ### Project Demo Video
 * [Project Demo](https://youtu.be/UK_T4BZNfHE)
@@ -69,7 +69,7 @@ The aim of this project is to create a simple yet powerful website that conglome
 * [Presentation 5](https://youtu.be/adKCtNKebDk)
 * [Presentation 6](https://youtu.be/6b5nxNPxcrs)
 * [Presentation 7](https://youtu.be/ldhJN-4ua4Q)
-* [Presentation 8](https://www.youtube.com/watch?v=wMSkbXmAUog)
+* [Presentation 8](https://youtu.be/wcTiqINz0rk)
 
 ### Project Demo Video
 * [Project Demo](https://youtu.be/h_plnzdEI_I)
